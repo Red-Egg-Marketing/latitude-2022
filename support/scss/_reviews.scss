@@ -83,7 +83,7 @@ $review-gap: 10px;
 		bottom: -6px;
 		width: 26px;
 		height: 26px;
-		padding: 3px;
+		padding: 1px;
 		background: $bg-color-6;
 		border-radius: 50%;
 		box-sizing: border-box;
@@ -111,6 +111,7 @@ $review-gap: 10px;
 }
 
 .review-card .review-date {
+	margin-top: 5px;
 	font-family: $font-review;
 	font-size: 12px;
 	line-height: 16px;
@@ -129,6 +130,7 @@ $review-gap: 10px;
 
 .review-card .review-stars {
 	display: block;
+	margin-top: 3px;
 	margin-bottom: 0.5rem;
 	line-height: 1;
 

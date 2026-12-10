@@ -13825,7 +13825,7 @@ body.archive .entry-header .single-portfolio h1 + p {
   bottom: -6px;
   width: 26px;
   height: 26px;
-  padding: 3px;
+  padding: 1px;
   background: #ffffff;
   border-radius: 50%;
   box-sizing: border-box;
@@ -13854,6 +13854,7 @@ body.archive .entry-header .single-portfolio h1 + p {
 }
 
 .review-card .review-date {
+  margin-top: 5px;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-size: 12px;
   line-height: 16px;
@@ -13873,6 +13874,7 @@ body.archive .entry-header .single-portfolio h1 + p {
 
 .review-card .review-stars {
   display: block;
+  margin-top: 3px;
   margin-bottom: 0.5rem;
   line-height: 1;
 }
