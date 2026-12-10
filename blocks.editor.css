@@ -5915,8 +5915,8 @@ p.contact-item {
 }
 
 .shortcode-section .wprev-slick-slider {
-  padding-left: 2.5rem;
-  padding-right: 2.5rem;
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
 }
 @media screen and (min-width: 768px) {
   .shortcode-section .wprev-slick-slider {
@@ -5936,6 +5936,7 @@ p.contact-item {
 
 .shortcode-section.testimonials-section {
   background: url(img/paint-texture.jpg) no-repeat center center/cover;
+  padding-bottom: 3rem;
 }
 @media screen and (min-width: 768px) {
   .shortcode-section.testimonials-section {
