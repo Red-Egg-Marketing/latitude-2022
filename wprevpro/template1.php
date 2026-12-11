@@ -50,9 +50,6 @@ if ( ! empty( $review->created_time_stamp ) ) {
 					<?php echo $latitude_review_name; ?>
 					<svg class="review-verified" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
 				</div>
-				<?php if ( $latitude_review_ago ) : ?>
-					<div class="review-date wprevdate"><?php echo $latitude_review_ago; ?></div>
-				<?php endif; ?>
 			</div>
 		</div><!-- .review-header -->
 
